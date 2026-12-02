@@ -280,7 +280,7 @@ h2 .slash { color: var(--faint); }
 .hero-copy h1 span { color: var(--dim); }
 .hero-role { display: grid; margin-top: 1rem; font-size: clamp(0.95rem, 2.6vw, 1.25rem); color: var(--ink); letter-spacing: 0.1em; }
 /* Keep the full headline footprint while letters type and erase. */
-.hero-role::after { content: "SOFTWARE ENGINEER - I build production web interfaces._"; visibility: hidden; pointer-events: none; grid-area: 1 / 1; }
+.hero-role::after { content: "SOFTWARE ENGINEER | FULL-STACK & AI APPLICATIONS_"; visibility: hidden; pointer-events: none; grid-area: 1 / 1; }
 .hero-role-live { grid-area: 1 / 1; }
 .hero-role .cursor { display: inline-block; width: 0.6em; color: var(--white); animation: blink 1s steps(2) infinite; }
 .hero-sub { margin-top: 1.2rem; color: var(--dim); max-width: 46ch; font-size: 0.92rem; }
@@ -487,7 +487,7 @@ footer a { color: var(--dim); }
     <a href="#terminal">Terminal</a>
     <a href="#contact">Contact</a>
     <button class="btn theme-btn" id="themeToggle" type="button" aria-label="Toggle light and dark mode"><span class="swatch" aria-hidden="true"></span><span id="themeLabel">LIGHT</span></button>
-    <a class="btn solid" href="resume/Nadeem_resume_2026-11-21.pdf" target="_blank" rel="noopener">Resume</a>
+    <a class="btn solid" href="resume/Nadeem_resume_2026-12-02.pdf" target="_blank" rel="noopener">Resume</a>
   </nav>
 </header>
 
@@ -497,11 +497,11 @@ footer a { color: var(--dim); }
     <div class="hero-copy">
       <p class="kicker">// Portfolio Interface v2.1</p>
       <h1>Nadeem</h1>
-      <p class="hero-role"><span class="hero-role-live">SOFTWARE ENGINEER - I build <span id="typed"></span><span class="cursor">_</span></span></p>
-      <p class="hero-sub">Based in Bengaluru. I build production interfaces at SmiRox using HTML, CSS and JavaScript, and use AI-assisted tools to support development.</p>
+      <p class="hero-role"><span class="hero-role-live">SOFTWARE ENGINEER | <span id="typed"></span><span class="cursor">_</span></span></p>
+      <p class="hero-sub">Based in Bengaluru. At SmiRox I build full-stack and AI-powered applications: Node.js backends, Python services and production interfaces.</p>
       <div class="hero-ctas">
         <a class="btn solid" href="#projects">View work</a>
-        <a class="btn" href="resume/Nadeem_resume_2026-11-21.pdf" target="_blank" rel="noopener">Download resume</a>
+        <a class="btn" href="resume/Nadeem_resume_2026-12-02.pdf" target="_blank" rel="noopener">Download resume</a>
         <a class="btn" href="#contact">Contact</a>
       </div>
       <p class="kicker" style="margin-top:1.5rem">Bengaluru, India | SmiRox Ventures LLP</p>
@@ -511,8 +511,8 @@ footer a { color: var(--dim); }
       <div class="sp-row"><span class="k">Role</span><span class="v">Software Engineer</span></div>
       <div class="sp-row"><span class="k">Base</span><span class="v">Bengaluru, India</span></div>
       <div class="sp-row"><span class="k">Work</span><span class="v">SmiRox Ventures LLP</span></div>
-      <div class="sp-row"><span class="k">Focus</span><span class="v">Frontend development</span></div>
-      <div class="sp-row"><span class="k">Tools</span><span class="v">HTML - CSS - JavaScript</span></div>
+      <div class="sp-row"><span class="k">Focus</span><span class="v">Full-stack &amp; AI applications</span></div>
+      <div class="sp-row"><span class="k">Tools</span><span class="v">Node.js - Python - AWS - JavaScript</span></div>
     </div>
   </section>
 
@@ -520,8 +520,8 @@ footer a { color: var(--dim); }
     <span class="sec-tag reveal">About</span>
     <h2 class="reveal">Software <span class="slash">/</span> Engineer</h2>
     <div class="panel reveal">
-      <p>I'm a software engineer focused on frontend development. At SmiRox, I redesigned FamEase interfaces across approximately eight domains and subdomains and built the UI for the company website. I also delivered a complete website for Only Apple Tech, an independent Apple-device repair business in Bengaluru.</p>
-      <p style="margin-top:1rem">I like turning inconsistent interfaces into clear, cohesive experiences. I use AI-assisted tools during development, with my work grounded in the product's needs and the code behind it.</p>
+      <p>I'm a software engineer building full-stack and AI applications, with about 9 months of hands-on experience. At SmiRox I fix Node.js backend issues, added rule-based guardrails to a Python AI assistant service, and built a Python MCP server that connects FamEase to ChatGPT and Claude, with the work deployed to AWS. I also redesigned FamEase interfaces across approximately eight domains and subdomains, designed the UI for the company website, and did SEO for FamEase and Only Apple Tech. I also delivered a complete website for Only Apple Tech, an independent Apple-device repair business in Bengaluru.</p>
+      <p style="margin-top:1rem">I like turning inconsistent interfaces into clear, cohesive experiences, and I build AI features such as RAG, multi-agent workflows and guardrails, grounded in the product's needs and the code behind it.</p>
       <p style="margin-top:1rem">Outside work, I experiment with robotics and electronics, especially ESP32 projects.</p>
     </div>
   </section>
@@ -536,16 +536,21 @@ footer a { color: var(--dim); }
       <div class="xp-dates">March 2026 - Present</div>
       <p>Internship followed by full-time work.</p>
       <ul>
+        <li>Fixed backend issues in Node.js, including a document-type mismatch that broke document creation and a broken PDF preview.</li>
+        <li>Added rule-based guardrails to the AI assistant (Python service) so it stays on topic for FamEase.</li>
+        <li>Created an MCP server in Python for FamEase and connected it to ChatGPT and Claude as a plugin to create certificate requests and track their progress.</li>
+        <li>Deployed these changes (UI, backend fixes, guardrails and MCP server) to AWS.</li>
         <li>Redesigned FamEase interfaces across approximately eight domains and subdomains using HTML, CSS and JavaScript.</li>
-        <li>Built the UI and visual design for smirox.com.</li>
-        <li>Deployed updates through the company's existing CI/CD pipeline.</li>
+        <li>Unified inconsistent layouts into a cohesive company theme and shipped UI changes to the company's React application.</li>
+        <li>Designed the UI and visual identity for smirox.com and deployed updates through the existing CI/CD pipeline.</li>
+        <li>Did SEO for FamEase so it is recognisable in search.</li>
       </ul>
     </div>
     <div class="xp-item reveal">
       <div class="xp-role">Freelance web development</div>
       <div class="xp-org">Only Apple Tech</div>
       <div class="xp-dates">Dec 2025 - Jan 2026</div>
-      <ul><li>Designed and delivered the business website, including its UI, branding and vector assets.</li></ul>
+      <ul><li>Designed and delivered the business website, including its UI, branding and vector assets.</li><li>Did SEO for the site so the business is recognisable in search.</li></ul>
     </div>
     <div class="xp-item reveal">
       <div class="xp-role">Education</div>
@@ -561,7 +566,7 @@ footer a { color: var(--dim); }
       <div class="panel card reveal">
         <div class="ph"><h3><span class="glyph">&#9670;</span> FamEase</h3></div>
         <p><b>Production UI work at SmiRox</b></p>
-        <p>Redesigned interfaces across approximately eight FamEase domains and subdomains, each with multiple pages. I used HTML, CSS and JavaScript to replace inconsistent layouts with a cohesive company theme and deployed updates through the existing CI/CD pipeline.</p>
+        <p>Redesigned interfaces across approximately eight FamEase domains and subdomains, each with multiple pages. I used HTML, CSS and JavaScript to replace inconsistent layouts with a cohesive company theme and deployed updates through the existing CI/CD pipeline. Also did SEO for FamEase.</p>
         <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
         <a class="card-link" href="https://famease.in" target="_blank" rel="noopener">Visit FamEase</a>
       </div>
@@ -575,9 +580,37 @@ footer a { color: var(--dim); }
       <div class="panel card reveal">
         <div class="ph"><h3><span class="glyph">&#9670;</span> Only Apple Tech</h3></div>
         <p><b>Delivered freelance website</b></p>
-        <p>Designed, built and delivered a complete website for an independent Apple-device repair business in Bengaluru, including the UI, visual branding and vector assets.</p>
+        <p>Designed, built and delivered a complete website for an independent Apple-device repair business in Bengaluru, including the UI, visual branding, vector assets and SEO.</p>
         <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
         <a class="card-link" href="https://onlyappletech.in" target="_blank" rel="noopener">Visit Only Apple Tech</a>
+      </div>
+      <div class="panel card reveal">
+        <div class="ph"><h3><span class="glyph">&#9670;</span> rag-eval-rerank</h3></div>
+        <p><b>AI project</b></p>
+        <p>RAG system that compares keyword, dense, hybrid and reranked retrieval, then answers with numbered citations.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">fastembed</span><span class="tag">Groq</span></div>
+        <a class="card-link" href="https://github.com/nadeem9986/rag-eval-rerank" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+      <div class="panel card reveal">
+        <div class="ph"><h3><span class="glyph">&#9670;</span> langgraph-research-crew</h3></div>
+        <p><b>AI project</b></p>
+        <p>Multi-agent workflow: a planner splits a goal, parallel workers research it, and a judge requests revisions.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span></div>
+        <a class="card-link" href="https://github.com/nadeem9986/langgraph-research-crew" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+      <div class="panel card reveal">
+        <div class="ph"><h3><span class="glyph">&#9670;</span> browser-agent</h3></div>
+        <p><b>AI project</b></p>
+        <p>Browser agent that does tasks on websites with an LLM, limited to allowed domains and blocked from risky clicks.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LLM</span></div>
+        <a class="card-link" href="https://github.com/nadeem9986/browser-agent" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+      <div class="panel card reveal">
+        <div class="ph"><h3><span class="glyph">&#9670;</span> legal-rag-guardrails-demo</h3></div>
+        <p><b>AI project</b></p>
+        <p>Adds input and output guardrails to a legal RAG chatbot, with a before/after comparison on free local models.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Local models</span></div>
+        <a class="card-link" href="https://github.com/nadeem9986/legal-rag-guardrails-demo" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
   </section>
@@ -587,6 +620,7 @@ footer a { color: var(--dim); }
     <h2 class="reveal">Tech <span class="slash">/</span> Arsenal</h2>
     <div class="skill-grid">
       <div class="panel skill-group reveal"><h3>Production frontend</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">UI design</span><span class="tag">CI/CD deployment</span></div></div>
+      <div class="panel skill-group reveal"><h3>Backend &amp; AI</h3><div class="tags"><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">RAG</span><span class="tag">MCP</span><span class="tag">AWS</span></div></div>
       <div class="panel skill-group reveal"><h3>Also in my toolkit - Frontend</h3><div class="tags"><span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">Figma</span></div></div>
       <div class="panel skill-group reveal"><h3>Also in my toolkit - Backend &amp; Data</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST APIs</span><span class="tag">MongoDB</span><span class="tag">MySQL</span></div></div>
       <div class="panel skill-group reveal"><h3>Also in my toolkit - Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">Linux</span></div></div>
@@ -623,7 +657,7 @@ footer a { color: var(--dim); }
         <h3 style="margin-bottom:0.6rem">Recruiter shortcut</h3>
         <p style="color:var(--dim);font-size:0.88rem">One page, no animations: my resume has the same story in plain text.</p>
         <div class="hero-ctas" style="margin-top:1.2rem">
-          <a class="btn solid" href="resume/Nadeem_resume_2026-11-21.pdf" target="_blank" rel="noopener">Download Resume</a>
+          <a class="btn solid" href="resume/Nadeem_resume_2026-12-02.pdf" target="_blank" rel="noopener">Download Resume</a>
           <a class="btn" href="mailto:nadeemise2025@gmail.com">Say Hello</a>
         </div>
       </div>
@@ -717,7 +751,7 @@ footer a { color: var(--dim); }
 
   /* typed headline */
   var typed = document.getElementById("typed");
-  var phrases = ["web interfaces for real products."];
+  var phrases = ["FULL-STACK & AI APPLICATIONS"];
   var pi = 0, ci = 0, deleting = false;
   function tick() {
     if (!typed) return;
@@ -776,10 +810,10 @@ footer a { color: var(--dim); }
   function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   var CMDS = {
     help: "Available commands:\n  about        who is Nadeem\n  experience   work history\n  projects     selected builds\n  skills       tech arsenal\n  contact      open a channel\n  resume       download the resume\n  github       open GitHub profile\n  linkedin     open LinkedIn\n  jarvis       ...\n  clear        wipe the screen",
-    about: "Nadeem - software engineer based in Bengaluru, India.\nBuilds production interfaces using HTML, CSS and JavaScript, with AI-assisted tools to support development.\nSoftware engineering at SmiRox Ventures LLP. Robotics on weekends, as a hobby.",
-    experience: "SmiRox Ventures LLP\n  Software engineering (full-time)   Apr 2026 - Present\n  Intern                             Mar 2026 - Apr 2026\n  > FamEase product UIs across ~8 domains/subdomains (HTML/CSS/JS)\n  > smirox.com company site UI | ships via company CI/CD\n\nOnly Apple Tech - freelance\n  Dec 2025 - Jan 2026\n  > Company website, live at https://onlyappletech.in",
-    projects: "FamEase - Production UI work at SmiRox | https://famease.in\nSmiRox - Company website UI | https://smirox.com\nOnly Apple Tech - Delivered freelance website | https://onlyappletech.in",
-    skills: "Production frontend: HTML5, CSS3, JavaScript, UI design, CI/CD deployment\nToolkit: React, Tailwind, Figma | Node.js, Express, REST APIs, MongoDB, MySQL | Git, GitHub, Docker, Linux | OpenAI and Gemini APIs | Kotlin, Jetpack Compose",
+    about: "Nadeem - software engineer based in Bengaluru, India.\nBuilds full-stack and AI applications: Node.js backends, Python services, RAG, agents and guardrails, deployed on AWS.\nSoftware engineering at SmiRox Ventures LLP. Robotics on weekends, as a hobby.",
+    experience: "SmiRox Ventures LLP\n  Software engineering (full-time)   Apr 2026 - Present\n  Intern                             Mar 2026 - Apr 2026\n  > Node.js backend fixes | rule-based guardrails for the AI assistant (Python)\n  > Python MCP server for FamEase (ChatGPT and Claude plugin) | AWS deploys\n  > FamEase product UIs across ~8 domains/subdomains | SEO\n  > smirox.com company site UI | ships via company CI/CD\n\nOnly Apple Tech - freelance\n  Dec 2025 - Jan 2026\n  > Company website and SEO, live at https://onlyappletech.in",
+    projects: "FamEase - Production UI work at SmiRox | https://famease.in\nSmiRox - Company website UI | https://smirox.com\nOnly Apple Tech - Delivered freelance website | https://onlyappletech.in\nrag-eval-rerank | https://github.com/nadeem9986/rag-eval-rerank\nlanggraph-research-crew | https://github.com/nadeem9986/langgraph-research-crew\nbrowser-agent | https://github.com/nadeem9986/browser-agent\nlegal-rag-guardrails-demo | https://github.com/nadeem9986/legal-rag-guardrails-demo",
+    skills: "Languages: Python, JavaScript, HTML5, CSS3\nBackend and AI: Node.js, Express, REST APIs, MongoDB, MySQL | LangChain, LangGraph, RAG, MCP, OpenAI and Gemini APIs\nFrontend: React, Tailwind, Figma | Engineering: AWS, Docker, Git, GitHub, Linux, CI/CD | Mobile: Kotlin, Jetpack Compose",
     contact: "Have a project or an engineering role in mind? Let's talk.\nEmail: nadeemise2025@gmail.com\nGitHub: https://github.com/nadeem9986\nLinkedIn: https://www.linkedin.com/in/nadeem-233a46256\nBengaluru, India",
     jarvis: "At your service, sir.\n(All systems nominal. Arc reactor output steady. Resume is one command away: 'resume')",
     sudo: "Nice try. This incident will be reported to the boss.",
@@ -792,7 +826,7 @@ footer a { color: var(--dim); }
     history.unshift(cmdline); hIdx = -1;
     var cmd = cmdline.toLowerCase().split(/\s+/)[0];
     if (cmd === "clear") { body.innerHTML = ""; return; }
-    if (cmd === "resume") { print("Opening resume/Nadeem_resume_2026-11-21.pdf ..."); window.open("resume/Nadeem_resume_2026-11-21.pdf", "_blank"); return; }
+    if (cmd === "resume") { print("Opening resume/Nadeem_resume_2026-12-02.pdf ..."); window.open("resume/Nadeem_resume_2026-12-02.pdf", "_blank"); return; }
     if (cmd === "github") { print("Opening github.com/nadeem9986 ..."); window.open("https://github.com/nadeem9986", "_blank"); return; }
     if (cmd === "linkedin") { print("Opening LinkedIn ..."); window.open("https://www.linkedin.com/in/nadeem-233a46256", "_blank"); return; }
     if (CMDS[cmd]) { print(esc(CMDS[cmd]).replace(/\n/g, "<br>")); return; }
